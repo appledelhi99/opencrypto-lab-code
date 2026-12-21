@@ -1,0 +1,7 @@
+OpportunityResearch v0.1 track as of bar 2026-12-21T03:00Z (research only; no paper trades)
+watchlist breakouts tracked 3; still matching the production rule at their signal hour 3; data errors none
+group	events	coins	mean_net_1h	mean_net_24h	mean_net_3d	mean_net_7d	mean_net_14d	median_net_14d	share_mfe14_ge10	share_mfe14_ge30	share_mae14_le_minus30	rulebook_n	rulebook_win_rate	rulebook_mean_net	rulebook_ci95_lo	rulebook_ci95_hi	target_rate	stop_rate	mean_round_trip_cost	median_max_paper_usd	share_1h_jump_gt15
+all rules	3	3	-4.71	-10.11	-15.71	-23.04	-29.50	-27.46	0.00	0.00	1.00	3	0.00	-30.20			0.00	1.00	0.38	30430	0.67
+rule C	3	3	-4.71	-10.11	-15.71	-23.04	-29.50	-27.46	0.00	0.00	1.00	3	0.00	-30.20			0.00	1.00	0.38	30430	0.67
+Returns are % after 0.10% fees per side and modelled slippage, from a simulated entry at the next hourly open; MFE/MAE from that entry; rulebook = +30% target, -30% stop, A/C 14-day and B 7-day time stop.
+api requests 8; failed attempts 0; failed calls 0; HTTP 429 0; HTTP 418 0; max used weight per minute 30 of 6000 (own pause at 3000); throttle pauses 0; candles refused (not closed) 0
